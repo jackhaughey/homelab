@@ -12,6 +12,11 @@ spec:
     repoURL: https://grafana.github.io/helm-charts
     chart: grafana
     targetRevision: 10.*
+    
+    helm:
+      values:
+        service:
+          type: LoadBalancer
 
   destination:
     server: https://kubernetes.default.svc
