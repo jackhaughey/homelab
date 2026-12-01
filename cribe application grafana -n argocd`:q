@@ -1,0 +1,273 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  annotations:
+    argocd.argoproj.io/hydrate: normal
+    argocd.argoproj.io/hydrate-timestamp: "2026-12-01T13:53:32.432128895Z"
+    kubectl.kubernetes.io/last-applied-configuration: |
+      {"apiVersion":"argoproj.io/v1alpha1","kind":"Application","metadata":{"annotations":{},"name":"grafana","namespace":"argocd"},"spec":{"destination":{"namespace":"grafana","server":"https://kubernetes.default.svc"},"project":"default","source":{"chart":"grafana","repoURL":"https://grafana.github.io/helm-charts","targetRevision":"10.*"},"syncPolicy":{"syncOptions":["CreateNamespace=true"]}}}
+  creationTimestamp: "2026-12-01T09:45:29Z"
+  generation: 128
+  name: grafana
+  namespace: argocd
+  resourceVersion: "251309434"
+  uid: 5a174110-a7d1-4fbd-be47-26252c1c5f5a
+spec:
+  destination:
+    namespace: grafana
+    server: https://kubernetes.default.svc
+  project: default
+  source:
+    chart: grafana
+    repoURL: https://grafana.github.io/helm-charts
+    targetRevision: 10.*
+  syncPolicy:
+    syncOptions:
+    - CreateNamespace=true
+status:
+  controllerNamespace: argocd
+  health:
+    lastTransitionTime: "2026-12-01T09:47:16Z"
+    status: Healthy
+  history:
+  - deployStartedAt: "2026-12-01T09:46:33Z"
+    deployedAt: "2026-12-01T09:46:34Z"
+    id: 0
+    initiatedBy:
+      username: admin
+    revision: 10.5.15
+    source:
+      chart: grafana
+      repoURL: https://grafana.github.io/helm-charts
+      targetRevision: 10.*
+  - deployStartedAt: "2026-12-01T13:48:34Z"
+    deployedAt: "2026-12-01T13:48:35Z"
+    id: 1
+    initiatedBy:
+      username: admin
+    revision: 10.5.15
+    source:
+      chart: grafana
+      repoURL: https://grafana.github.io/helm-charts
+      targetRevision: 10.*
+  - deployStartedAt: "2026-12-01T13:49:04Z"
+    deployedAt: "2026-12-01T13:49:05Z"
+    id: 2
+    initiatedBy:
+      username: admin
+    revision: 10.5.15
+    source:
+      chart: grafana
+      repoURL: https://grafana.github.io/helm-charts
+      targetRevision: 10.*
+  - deployStartedAt: "2026-12-01T13:50:11Z"
+    deployedAt: "2026-12-01T13:50:12Z"
+    id: 3
+    initiatedBy:
+      username: admin
+    revision: 10.5.15
+    source:
+      chart: grafana
+      repoURL: https://grafana.github.io/helm-charts
+      targetRevision: 10.*
+  - deployStartedAt: "2026-12-01T13:53:45Z"
+    deployedAt: "2026-12-01T13:53:46Z"
+    id: 4
+    initiatedBy:
+      username: admin
+    revision: 10.5.15
+    source:
+      chart: grafana
+      repoURL: https://grafana.github.io/helm-charts
+      targetRevision: 10.*
+  - deployStartedAt: "2026-12-01T14:01:08Z"
+    deployedAt: "2026-12-01T14:01:09Z"
+    id: 5
+    initiatedBy:
+      username: admin
+    revision: 10.5.15
+    source:
+      chart: grafana
+      repoURL: https://grafana.github.io/helm-charts
+      targetRevision: 10.*
+  operationState:
+    finishedAt: "2026-12-01T14:01:09Z"
+    message: successfully synced (all tasks run)
+    operation:
+      initiatedBy:
+        username: admin
+      retry: {}
+      sync:
+        revision: 10.5.15
+        source:
+          chart: grafana
+          repoURL: https://grafana.github.io/helm-charts
+          targetRevision: 10.*
+        syncOptions:
+        - CreateNamespace=true
+        syncStrategy:
+          hook: {}
+    phase: Succeeded
+    startedAt: "2026-12-01T14:01:08Z"
+    syncResult:
+      resources:
+      - group: ""
+        hookPhase: Running
+        kind: ServiceAccount
+        message: serviceaccount/grafana unchanged
+        name: grafana
+        namespace: grafana
+        status: Synced
+        syncPhase: Sync
+        version: v1
+      - group: ""
+        hookPhase: Running
+        kind: Secret
+        message: secret/grafana unchanged
+        name: grafana
+        namespace: grafana
+        status: Synced
+        syncPhase: Sync
+        version: v1
+      - group: ""
+        hookPhase: Running
+        kind: ConfigMap
+        message: configmap/grafana unchanged
+        name: grafana
+        namespace: grafana
+        status: Synced
+        syncPhase: Sync
+        version: v1
+      - group: rbac.authorization.k8s.io
+        hookPhase: Running
+        kind: ClusterRole
+        message: clusterrole.rbac.authorization.k8s.io/grafana-clusterrole reconciledclusterrole.rbac.authorization.k8s.io/grafana-clusterrole
+          configured
+        name: grafana-clusterrole
+        namespace: grafana
+        status: Synced
+        syncPhase: Sync
+        version: v1
+      - group: rbac.authorization.k8s.io
+        hookPhase: Running
+        kind: ClusterRoleBinding
+        message: clusterrolebinding.rbac.authorization.k8s.io/grafana-clusterrolebinding
+          reconciledclusterrolebinding.rbac.authorization.k8s.io/grafana-clusterrolebinding
+          unchanged
+        name: grafana-clusterrolebinding
+        namespace: grafana
+        status: Synced
+        syncPhase: Sync
+        version: v1
+      - group: rbac.authorization.k8s.io
+        hookPhase: Running
+        kind: Role
+        message: role.rbac.authorization.k8s.io/grafana reconciledrole.rbac.authorization.k8s.io/grafana
+          configured
+        name: grafana
+        namespace: grafana
+        status: Synced
+        syncPhase: Sync
+        version: v1
+      - group: rbac.authorization.k8s.io
+        hookPhase: Running
+        kind: RoleBinding
+        message: rolebinding.rbac.authorization.k8s.io/grafana reconciledrolebinding.rbac.authorization.k8s.io/grafana
+          unchanged
+        name: grafana
+        namespace: grafana
+        status: Synced
+        syncPhase: Sync
+        version: v1
+      - group: ""
+        hookPhase: Running
+        kind: Service
+        message: service/grafana unchanged
+        name: grafana
+        namespace: grafana
+        status: Synced
+        syncPhase: Sync
+        version: v1
+      - group: apps
+        hookPhase: Running
+        images:
+        - docker.io/grafana/grafana:12.3.1
+        kind: Deployment
+        message: deployment.apps/grafana configured
+        name: grafana
+        namespace: grafana
+        status: Synced
+        syncPhase: Sync
+        version: v1
+      revision: 10.5.15
+      source:
+        chart: grafana
+        repoURL: https://grafana.github.io/helm-charts
+        targetRevision: 10.*
+  reconciledAt: "2026-12-01T14:01:09Z"
+  resourceHealthSource: appTree
+  resources:
+  - kind: ConfigMap
+    name: grafana
+    namespace: grafana
+    status: Synced
+    version: v1
+  - kind: Secret
+    name: grafana
+    namespace: grafana
+    status: Synced
+    version: v1
+  - kind: Service
+    name: grafana
+    namespace: grafana
+    status: Synced
+    version: v1
+  - kind: ServiceAccount
+    name: grafana
+    namespace: grafana
+    status: Synced
+    version: v1
+  - group: apps
+    kind: Deployment
+    name: grafana
+    namespace: grafana
+    status: Synced
+    version: v1
+  - group: rbac.authorization.k8s.io
+    kind: ClusterRole
+    name: grafana-clusterrole
+    status: Synced
+    version: v1
+  - group: rbac.authorization.k8s.io
+    kind: ClusterRoleBinding
+    name: grafana-clusterrolebinding
+    status: Synced
+    version: v1
+  - group: rbac.authorization.k8s.io
+    kind: Role
+    name: grafana
+    namespace: grafana
+    status: Synced
+    version: v1
+  - group: rbac.authorization.k8s.io
+    kind: RoleBinding
+    name: grafana
+    namespace: grafana
+    status: Synced
+    version: v1
+  sourceHydrator: {}
+  sourceType: Helm
+  summary:
+    images:
+    - docker.io/grafana/grafana:12.3.1
+  sync:
+    comparedTo:
+      destination:
+        namespace: grafana
+        server: https://kubernetes.default.svc
+      source:
+        chart: grafana
+        repoURL: https://grafana.github.io/helm-charts
+        targetRevision: 10.*
+    revision: 10.5.15
+    status: Synced
