@@ -24,6 +24,10 @@ spec:
           storageClass: nfs-client
           size: 10Gi
 
+	gitea:
+          metrics:
+            enabled: true
+
   destination:
     server: https://kubernetes.default.svc
     namespace: gitea
