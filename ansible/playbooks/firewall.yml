@@ -1,0 +1,13 @@
+- name: Configure firewall
+  hosts: kubernetes
+  become: true
+
+  tasks:
+
+    - name: Open ports
+      ansible.posix.firewalld:
+        port: "{{ item }}"
+        state: enabled
+        permanent: true
+        immediate: true
+      loop: "{{ firewall_ports }}"
