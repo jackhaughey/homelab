@@ -2,6 +2,7 @@
 - name: Update Kubernetes nodes
   hosts: k8s_workers
   become: true
+  serial: 1
 
   tasks:
 
