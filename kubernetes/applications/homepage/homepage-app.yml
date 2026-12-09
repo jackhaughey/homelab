@@ -19,6 +19,9 @@ spec:
           main:
             type: LoadBalancer
 
+      env:
+        HOMEPAGE_ALLOWED_HOSTS: 10.2.0.235:3000
+
   destination:
     server: https://kubernetes.default.svc
     namespace: homepage
