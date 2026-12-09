@@ -16,7 +16,8 @@ spec:
     helm:
       values: |
         service:
-          type: LoadBalancer
+          main:
+            type: LoadBalancer
 
   destination:
     server: https://kubernetes.default.svc
