@@ -22,6 +22,22 @@ spec:
         env:
           HOMEPAGE_ALLOWED_HOSTS: 10.2.0.235:3000
 
+        config:
+          services:
+            - Infrastructure:
+                - ArgoCD:
+                    href: http://10.2.0.xxx
+
+                - Grafana:
+                    href: http://10.2.0.xxx
+
+                - Prometheus:
+                    href: http://10.2.0.xxx
+
+            - Applications:
+                - Gitea:
+                    href: http://10.2.0.234:3000
+
   destination:
     server: https://kubernetes.default.svc
     namespace: homepage
