@@ -26,17 +26,17 @@ spec:
           services:
             - Infrastructure:
                 - ArgoCD:
-                    href: http://10.2.0.xxx
+                    href: http://10.2.0.234
 
                 - Grafana:
-                    href: http://10.2.0.xxx
+                    href: http://10.2.0.230
 
                 - Prometheus:
-                    href: http://10.2.0.xxx
+                    href: http://10.2.0.233
 
             - Applications:
                 - Gitea:
-                    href: http://10.2.0.234:3000
+                    href: http://10.2.0.231:3000
 
   destination:
     server: https://kubernetes.default.svc
