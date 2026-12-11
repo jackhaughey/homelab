@@ -41,7 +41,7 @@ spec:
             - resources:
                 cpu: true
                 memory: true
-                expanded: true
+#                 expanded: true
             - search:
                 provider: duckduckgo
             - datetime:
