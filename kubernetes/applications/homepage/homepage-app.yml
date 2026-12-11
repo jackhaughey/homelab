@@ -37,6 +37,11 @@ spec:
             - Applications:
                 - Gitea:
                     href: http://10.2.0.231:3000
+          widgets:
+            - resources:
+                cpu: true
+            - search:
+                provider: duckduckgo
 
   destination:
     server: https://kubernetes.default.svc
