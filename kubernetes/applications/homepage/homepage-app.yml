@@ -40,9 +40,12 @@ spec:
           widgets:
             - resources:
                 cpu: true
+                memory: true
+                expanded: true
             - search:
                 provider: duckduckgo
-
+            - datetime:
+                text_size: xl
   destination:
     server: https://kubernetes.default.svc
     namespace: homepage
