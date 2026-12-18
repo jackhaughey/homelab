@@ -1,7 +1,7 @@
 # Certificate Process
 
 
-
+```
 FreeIPA CA
     │
     │ signs certificates
@@ -18,3 +18,4 @@ Certificate resources
     │
     ▼
 TLS secrets used by applications
+```
