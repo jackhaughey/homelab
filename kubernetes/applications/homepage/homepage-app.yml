@@ -23,6 +23,8 @@ spec:
           HOMEPAGE_ALLOWED_HOSTS: 10.2.0.235:3000
 
         config:
+          bookmarks: []
+
           services:
             - Infrastructure:
                 - ArgoCD:
